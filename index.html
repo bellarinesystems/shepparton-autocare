@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shepparton Autocare — Honest Local Mechanic on Naomi Street</title>
+<meta name="description" content="Honest, friendly mechanic in Shepparton. Logbook servicing, A/C regas, brakes & repairs on Naomi St. Fair pricing, fast turnaround. Call (03) 5821 4494.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --primary: #1A1A2E;
+  --secondary: #E8390E;
+  --accent: #F5A623;
+  --neutral: #F2F0EB;
+  --ink: #1A1A2E;
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'IBM Plex Sans', sans-serif;
+  background: var(--neutral);
+  color: var(--ink);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+h1, h2, h3, h4 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 800;
+  line-height: 0.95;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+}
+
+/* HEX MOTIF */
+.hex {
+  display: inline-block;
+  width: 100%; height: 100%;
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+}
+.hex-bullet {
+  display: inline-block;
+  width: 14px; height: 16px;
+  background: var(--secondary);
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+.hex-divider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  padding: 30px 0;
+}
+.hex-divider span {
+  width: 22px; height: 26px;
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+}
+.hex-divider span:nth-child(1) { background: var(--primary); }
+.hex-divider span:nth-child(2) { background: var(--accent); width: 32px; height: 38px; }
+.hex-divider span:nth-child(3) { background: var(--secondary); }
+
+/* NAV */
+nav {
+  position: sticky;
+  top: 0;
+  background: var(--primary);
+  z-index: 1000;
+  padding: 16px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid var(--accent);
+}
+.logo {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: 1.5rem;
+  color: var(--neutral);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo .hex-mark {
+  width: 24px; height: 28px;
+  background: var(--accent);
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+}
+.nav-links {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+.nav-links a {
+  color: var(--neutral);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--accent); }
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--neutral);
+  font-size: 1.6rem;
+  cursor: pointer;
+  width: 48px; height: 48px;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  background: var(--neutral);
+  padding: 80px 6% 120px;
+  overflow: hidden;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+}
+.hero-shapes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+.hero-hex {
+  position: absolute;
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+}
+.hero-hex-1 {
+  width: 520px; height: 600px;
+  background: var(--primary);
+  top: -80px; right: -120px;
+  opacity: 0.95;
+}
+.hero-hex-2 {
+  width: 380px; height: 440px;
+  background: var(--accent);
+  bottom: -100px; right: 180px;
+  opacity: 0.9;
+}
+.hero-hex-3 {
+  width: 240px; height: 280px;
+  background: var(--secondary);
+  top: 40%; right: 380px;
+  opacity: 0.85;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+}
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--secondary);
+  margin-bottom: 28px;
+}
+.hero-eyebrow::before {
+  content: '';
+  width: 40px; height: 2px;
+  background: var(--secondary);
+}
+.hero h1 {
+  font-size: clamp(2.6rem, 7vw, 6rem);
+  color: var(--primary);
+  margin-bottom: 28px;
+  font-weight: 900;
+}
+.hero h1 .ink-accent {
+  color: var(--secondary);
+  display: inline-block;
+}
+.hero p.lead {
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+  max-width: 620px;
+  margin-bottom: 40px;
+  color: #2a2a3e;
+}
+.cta-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 32px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  min-height: 48px;
+}
+.btn-primary {
+  background: var(--primary);
+  color: var(--neutral);
+}
+.btn-primary:hover {
+  background: var(--secondary);
+  transform: translateY(-2px);
+}
+.btn-secondary {
+  background: var(--accent);
+  color: var(--primary);
+}
+.btn-secondary:hover {
+  background: var(--primary);
+  color: var(--neutral);
+  transform: translateY(-2px);
+}
+
+/* SELLING POINTS */
+.selling {
+  background: var(--primary);
+  color: var(--neutral);
+  padding: 100px 6%;
+  position: relative;
+}
+.selling::before {
+  content: '';
+  position: absolute;
+  top: -60px; left: 8%;
+  width: 120px; height: 140px;
+  background: var(--accent);
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+  opacity: 0.95;
+}
+.section-head {
+  margin-bottom: 60px;
+  max-width: 800px;
+}
+.section-head .label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  color: var(--accent);
+  margin-bottom: 16px;
+  display: block;
+}
+.section-head h2 {
+  font-size: clamp(2.2rem, 5vw, 4rem);
+}
+.selling-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px 60px;
+}
+.selling-item {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+.selling-icon {
+  flex-shrink: 0;
+  width: 64px; height: 72px;
+  background: var(--secondary);
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  color: var(--neutral);
+}
+.selling-item:nth-child(2) .selling-icon { background: var(--accent); color: var(--primary); }
+.selling-item:nth-child(3) .selling-icon { background: var(--accent); color: var(--primary); }
+.selling-item h3 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  color: var(--neutral);
+}
+.selling-item p {
+  color: rgba(242, 240, 235, 0.8);
+  font-size: 0.98rem;
+}
+
+/* SERVICES */
+.services {
+  padding: 100px 6%;
+  background: var(--neutral);
+  position: relative;
+}
+.services-list {
+  display: flex;
+  flex-direction: column;
+}
+.service-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 200px;
+  gap: 40px;
+  align-items: center;
+  padding: 36px 0;
+  border-top: 2px solid var(--primary);
+  transition: padding-left 0.3s;
+}
+.service-row:last-child { border-bottom: 2px solid var(--primary); }
+.service-row:hover { padding-left: 20px; background: rgba(245, 166, 35, 0.08); }
+.service-num {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: 3rem;
+  color: var(--secondary);
+  line-height: 1;
+}
+.service-content h3 {
+  font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+.service-content p {
+  color: #3a3a4a;
+  max-width: 700px;
+}
+.service-hex {
+  width: 80px; height: 92px;
+  background: var(--primary);
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  font-size: 1.6rem;
+  margin-left: auto;
+}
+
+/* ABOUT */
+.about {
+  padding: 100px 6%;
+  background: var(--primary);
+  color: var(--neutral);
+  position: relative;
+  overflow: hidden;
+}
+.about::after {
+  content: '';
+  position: absolute;
+  bottom: -120px; right: -80px;
+  width: 380px; height: 440px;
+  background: var(--secondary);
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+  opacity: 0.4;
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+.about h2 {
+  font-size: clamp(2.2rem, 5vw, 4.5rem);
+  margin-bottom: 28px;
+  color: var(--neutral);
+}
+.about h2 span { color: var(--accent); }
+.about p {
+  color: rgba(242, 240, 235, 0.85);
+  font-size: 1.05rem;
+  margin-bottom: 30px;
+}
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.stat {
+  position: relative;
+  padding: 30px 20px;
+  background: rgba(245, 166, 35, 0.1);
+  border-left: 4px solid var(--accent);
+}
+.stat-num {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: 3rem;
+  color: var(--accent);
+  line-height: 1;
+}
+.stat-label {
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  color: var(--neutral);
+  margin-top: 8px;
+}
+.about-visual {
+  position: relative;
+  height: 480px;
+}
+.about-visual .av-hex {
+  position: absolute;
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+}
+.av-hex-1 { width: 320px; height: 370px; background: var(--accent); top: 30px; left: 20px; }
+.av-hex-2 { width: 240px; height: 280px; background: var(--secondary); top: 140px; left: 200px; }
+.av-hex-3 { width: 180px; height: 210px; background: var(--neutral); top: 0; right: 40px; opacity: 0.9; }
+.av-hex-1::after, .av-hex-2::after {
+  content: '\f0ad';
+  font-family: 'Font Awesome 6 Free';
+  font-weight: 900;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  color: var(--primary);
+  opacity: 0.25;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+  padding: 100px 6%;
+  background: var(--neutral);
+}
+.test-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 50px;
+}
+.test-card {
+  background: white;
+  padding: 40px 32px;
+  position: relative;
+  border-top: 6px solid var(--secondary);
+}
+.test-card:nth-child(2) { border-top-color: var(--accent); }
+.test-card:nth-child(3) { border-top-color: var(--primary); }
+.test-card::before {
+  content: '';
+  position: absolute;
+  top: -20px; right: 20px;
+  width: 36px; height: 42px;
+  background: var(--primary);
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+}
+.test-stars {
+  color: var(--accent);
+  margin-bottom: 18px;
+  letter-spacing: 2px;
+}
+.test-quote {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: 1.3rem;
+  line-height: 1.3;
+  color: var(--primary);
+  margin-bottom: 24px;
+}
+.test-author {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--secondary);
+  font-weight: 600;
+}
+.section-head.dark h2 { color: var(--primary); }
+.section-head.dark .label { color: var(--secondary); }
+
+/* PROCESS */
+.process {
+  padding: 100px 6%;
+  background: var(--accent);
+  color: var(--primary);
+  position: relative;
+  overflow: hidden;
+}
+.process::before {
+  content: '';
+  position: absolute;
+  top: 60px; right: -100px;
+  width: 280px; height: 320px;
+  background: var(--primary);
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+  opacity: 0.1;
+}
+.section-head.proc .label { color: var(--primary); }
+.section-head.proc h2 { color: var(--primary); }
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  position: relative;
+  z-index: 2;
+}
+.proc-step {
+  position: relative;
+  padding: 30px 24px;
+  background: var(--neutral);
+}
+.proc-step::before {
+  content: '';
+  position: absolute;
+  top: -24px; left: 24px;
+  width: 56px; height: 64px;
+  background: var(--primary);
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.proc-num {
+  position: absolute;
+  top: -8px; left: 24px;
+  width: 56px; height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: 1.6rem;
+  color: var(--accent);
+  z-index: 2;
+}
+.proc-step h3 {
+  font-size: 1.4rem;
+  margin: 50px 0 12px;
+  color: var(--primary);
+}
+.proc-step p {
+  font-size: 0.95rem;
+  color: #3a3a4a;
+}
+
+/* FAQ */
+.faq {
+  padding: 100px 6%;
+  background: var(--neutral);
+}
+.faq-list {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.faq-item {
+  border-bottom: 2px solid var(--primary);
+  padding: 4px 0;
+}
+.faq-q {
+  width: 100%;
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 24px 60px 24px 0;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: var(--primary);
+  cursor: pointer;
+  position: relative;
+  text-transform: uppercase;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.faq-q::after {
+  content: '+';
+  position: absolute;
+  right: 12px; top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  color: var(--secondary);
+  transition: transform 0.3s;
+}
+.faq-item.open .faq-q::after { content: '−'; }
+.faq-a {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.3s;
+  padding: 0 0 0 30px;
+}
+.faq-item.open .faq-a {
+  max-height: 500px;
+  padding: 0 0 28px 30px;
+}
+.faq-a p {
+  color: #2a2a3e;
+  font-size: 1rem;
+}
+
+/* HOURS LOCATION */
+.hours-location {
+  padding: 100px 6%;
+  background: var(--primary);
+  color: var(--neutral);
+}
+.hl-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: stretch;
+}
+.hl-info h2 {
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  margin-bottom: 30px;
+  color: var(--neutral);
+}
+.hours-list {
+  list-style: none;
+  margin-bottom: 36px;
+}
+.hours-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(242, 240, 235, 0.15);
+  font-size: 1rem;
+}
+.hours-list li .hex-bullet { background: var(--accent); }
+.hours-list .day {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  display: flex;
+  align-items: center;
+}
+.hours-list .time {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.hours-list li.closed .time { color: var(--secondary); }
+.address-block {
+  margin-top: 24px;
+  padding: 24px;
+  background: rgba(245, 166, 35, 0.1);
+  border-left: 4px solid var(--accent);
+}
+.address-block strong {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 8px;
+  color: var(--accent);
+}
+.map-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4/5;
+  min-height: 400px;
+  border: 4px solid var(--accent);
+}
+.map-container iframe {
+  width: 100%; height: 100%;
+  border: 0;
+  display: block;
+  filter: grayscale(0.2) contrast(1.05);
+}
+
+/* CONTACT */
+.contact {
+  padding: 100px 6%;
+  background: var(--secondary);
+  color: var(--neutral);
+  position: relative;
+  overflow: hidden;
+}
+.contact::before {
+  content: '';
+  position: absolute;
+  bottom: -150px; left: -80px;
+  width: 380px; height: 440px;
+  background: var(--primary);
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+  opacity: 0.3;
+}
+.contact-inner {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.contact h2 {
+  font-size: clamp(2.4rem, 5vw, 4.5rem);
+  margin-bottom: 24px;
+  color: var(--neutral);
+}
+.contact .lead {
+  margin-bottom: 36px;
+  font-size: 1.05rem;
+  color: rgba(242, 240, 235, 0.95);
+}
+.phone-mega {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: clamp(2rem, 4.5vw, 3.4rem);
+  color: var(--neutral);
+  text-decoration: none;
+  padding: 20px 32px;
+  background: var(--primary);
+  margin-bottom: 24px;
+  transition: transform 0.2s;
+}
+.phone-mega:hover { transform: translateY(-3px); background: var(--accent); color: var(--primary); }
+.phone-mega i { color: var(--accent); }
+.phone-mega:hover i { color: var(--primary); }
+.contact-card {
+  background: var(--neutral);
+  color: var(--primary);
+  padding: 40px;
+  position: relative;
+}
+.contact-card::before {
+  content: '';
+  position: absolute;
+  top: -30px; right: -30px;
+  width: 100px; height: 116px;
+  background: var(--accent);
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+}
+.contact-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+.contact-card .info-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 18px;
+  font-size: 0.98rem;
+}
+.contact-card .info-row i {
+  color: var(--secondary);
+  font-size: 1.1rem;
+  width: 24px;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+.mailto-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--primary);
+  color: var(--neutral);
+  padding: 16px 28px;
+  text-decoration: none;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 1.05rem;
+  margin-top: 14px;
+  transition: background 0.2s;
+}
+.mailto-btn:hover { background: var(--secondary); }
+
+/* FOOTER */
+footer {
+  background: #0f0f1e;
+  color: rgba(242, 240, 235, 0.7);
+  padding: 50px 6% 30px;
+  text-align: center;
+  border-top: 4px solid var(--accent);
+}
+footer .logo { justify-content: center; margin-bottom: 20px; }
+footer p { font-size: 0.9rem; margin-bottom: 8px; }
+footer a { color: var(--accent); text-decoration: none; }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hamburger { display: block; }
+  .nav-links {
+    position: absolute;
+    top: 100%; left: 0; right: 0;
+    background: var(--primary);
+    flex-direction: column;
+    padding: 20px 6%;
+    gap: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s;
+  }
+  .nav-links.open { max-height: 500px; }
+  .nav-links li { width: 100%; border-top: 1px solid rgba(242, 240, 235, 0.1); }
+  .nav-links a { display: block; padding: 16px 0; min-height: 48px; }
+  .hero { padding: 60px 6% 100px; min-height: auto; }
+  .hero-hex-1 { width: 320px; height: 370px; right: -150px; }
+  .hero-hex-2 { width: 240px; height: 280px; right: 60px; bottom: -80px; }
+  .hero-hex-3 { width: 160px; height: 184px; right: 200px; }
+  .selling-grid { grid-template-columns: 1fr; gap: 40px; }
+  .service-row { grid-template-columns: 60px 1fr; gap: 20px; padding: 28px 0; }
+  .service-hex { display: none; }
+  .service-num { font-size: 2.2rem; }
+  .about-grid { grid-template-columns: 1fr; gap: 50px; }
+  .about-visual { height: 360px; }
+  .test-grid { grid-template-columns: 1fr; }
+  .process-steps { grid-template-columns: 1fr 1fr; gap: 40px 20px; }
+  .hl-grid { grid-template-columns: 1fr; gap: 40px; }
+  .contact-inner { grid-template-columns: 1fr; gap: 50px; }
+  .about-stats { gap: 12px; }
+  .stat { padding: 20px 14px; }
+  .stat-num { font-size: 2rem; }
+}
+@media (max-width: 480px) {
+  .hero { padding: 50px 6% 80px; }
+  .selling, .services, .about, .testimonials, .process, .faq, .hours-location, .contact { padding: 70px 6%; }
+  .process-steps { grid-template-columns: 1fr; }
+  .about-stats { grid-template-columns: 1fr; }
+  .cta-row { flex-direction: column; align-items: stretch; }
+  .btn { justify-content: center; }
+  .contact-card { padding: 30px 24px; }
+  .phone-mega { padding: 16px 22px; }
+  .av-hex-1 { width: 240px; height: 278px; }
+  .av-hex-2 { width: 180px; height: 210px; left: 130px; }
+  .av-hex-3 { width: 140px; height: 162px; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="logo"><span class="hex-mark"></span> Shepparton Autocare</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-shapes">
+    <div class="hero-hex hero-hex-1"></div>
+    <div class="hero-hex hero-hex-2"></div>
+    <div class="hero-hex hero-hex-3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Naomi Street · Goulburn Valley</div>
+    <h1>The Honest Shepparton Mechanic <span class="ink-accent">Locals Keep Coming Back To.</span></h1>
+    <p class="lead">Friendly, straightforward car servicing and repairs on Naomi Street, Shepparton — looking after Goulburn Valley drivers with fair pricing and quality workmanship.</p>
+    <div class="cta-row">
+      <a href="tel:0358214494" class="btn btn-primary"><i class="fa-solid fa-wrench"></i> Book Your Service</a>
+      <a href="#contact" class="btn btn-secondary"><i class="fa-solid fa-tag"></i> Get a Free Quote</a>
+    </div>
+  </div>
+</section>
+
+<!-- SELLING POINTS -->
+<section class="selling">
+  <div class="section-head">
+    <span class="label">Why Locals Trust Us</span>
+    <h2>No Spin. No Surprises. Just a Proper Job.</h2>
+  </div>
+  <div class="selling-grid">
+    <div class="selling-item">
+      <div class="selling-icon"><i class="fa-solid fa-handshake"></i></div>
+      <div>
+        <h3>Genuinely Honest Advice</h3>
+        <p>We tell you what your car needs now, what can wait, and what's nonsense. Customers regularly mention our straight-up communication — because that's just how we do business.</p>
+      </div>
+    </div>
+    <div class="selling-item">
+      <div class="selling-icon"><i class="fa-solid fa-gauge-high"></i></div>
+      <div>
+        <h3>Fast Turnaround, Done Properly</h3>
+        <p>Most servicing is wrapped up the same day so you're not stranded without a car. Quick doesn't mean rushed — every job gets the attention it deserves.</p>
+      </div>
+    </div>
+    <div class="selling-item">
+      <div class="selling-icon"><i class="fa-solid fa-face-smile"></i></div>
+      <div>
+        <h3>Friendly Faces Every Visit</h3>
+        <p>Our team actually likes a chat and explaining things in plain English. No condescending lectures, no awkward silences — just helpful people who want to make your day easier.</p>
+      </div>
+    </div>
+    <div class="selling-item">
+      <div class="selling-icon"><i class="fa-solid fa-tag"></i></div>
+      <div>
+        <h3>Fair, Up-Front Pricing</h3>
+        <p>You'll get a clear quote before we touch a spanner, and we stick to it. No surprise add-ons, no inflated invoices — just honest workshop rates Shepparton families can rely on.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-head dark">
+    <span class="label">What We Sort</span>
+    <h2>Workshop Services for Every Goulburn Valley Vehicle</h2>
+  </div>
+  <div class="services-list">
+    <div class="service-row">
+      <div class="service-num">01</div>
+      <div class="service-content">
+        <h3>Logbook & Routine Servicing</h3>
+        <p>Manufacturer-standard logbook servicing that keeps your new car warranty intact and your engine running sweet. We use quality parts and stamp your book just like the dealership — without the dealership price tag.</p>
+      </div>
+      <div class="service-hex"><i class="fa-solid fa-book"></i></div>
+    </div>
+    <div class="service-row">
+      <div class="service-num">02</div>
+      <div class="service-content">
+        <h3>Air Conditioning Service & Regas</h3>
+        <p>Shepparton summers are no joke, so a properly working aircon isn't a luxury. We diagnose, regas and repair vehicle A/C systems to get the cold air blowing again — usually in a single visit.</p>
+      </div>
+      <div class="service-hex"><i class="fa-solid fa-snowflake"></i></div>
+    </div>
+    <div class="service-row">
+      <div class="service-num">03</div>
+      <div class="service-content">
+        <h3>Brakes, Suspension & Steering</h3>
+        <p>From squealing pads to dodgy ball joints, we handle the safety-critical jobs that keep your car planted on Goulburn Valley roads. Honest assessments, no scare tactics — just what actually needs doing.</p>
+      </div>
+      <div class="service-hex"><i class="fa-solid fa-circle-stop"></i></div>
+    </div>
+    <div class="service-row">
+      <div class="service-num">04</div>
+      <div class="service-content">
+        <h3>Batteries, Auto Electrical & Diagnostics</h3>
+        <p>Flat battery, dash warning lights or starting issues? We sort the electrical gremlins with proper scan-tool diagnostics and quality replacement batteries fitted while you wait.</p>
+      </div>
+      <div class="service-hex"><i class="fa-solid fa-car-battery"></i></div>
+    </div>
+    <div class="service-row">
+      <div class="service-num">05</div>
+      <div class="service-content">
+        <h3>Pre-Purchase & Roadworthy Inspections</h3>
+        <p>Buying a used car or selling one on? We give vehicles a thorough once-over so you know exactly what you're dealing with before money changes hands.</p>
+      </div>
+      <div class="service-hex"><i class="fa-solid fa-clipboard-check"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-grid">
+    <div>
+      <span class="label" style="color: var(--accent); font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.25em; display:block; margin-bottom: 16px;">About the Workshop</span>
+      <h2>Your Local Mechanic <span>on Naomi Street.</span></h2>
+      <p>Shepparton Autocare has built its reputation the old-fashioned way — by treating every customer like a neighbour and every car like our own. Whether it's a quick A/C regas before summer or a full logbook service on the family Hyundai, our team gets the work sorted properly the first time without padding the bill.</p>
+      <p>Locals tell us they appreciate the straight talk, the friendly chat at the counter, and knowing exactly what's been done and why. That's the kind of workshop we've always wanted to be.</p>
+      <div class="about-stats">
+        <div class="stat">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Five-Star Reviews</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">All</div>
+          <div class="stat-label">Makes & Models</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">1</div>
+          <div class="stat-label">Trusted Local Team</div>
+        </div>
+      </div>
+    </div>
+    <div class="about-visual">
+      <div class="av-hex av-hex-1"></div>
+      <div class="av-hex av-hex-2"></div>
+      <div class="av-hex av-hex-3"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="section-head dark">
+    <span class="label">Word on the Street</span>
+    <h2>What Shepparton Drivers Are Saying</h2>
+  </div>
+  <div class="hex-divider"><span></span><span></span><span></span></div>
+  <div class="test-grid">
+    <div class="test-card">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-quote">"Good honest local mechanic. Very friendly and helpful staff!"</p>
+      <div class="test-author">— A Ferrari</div>
+    </div>
+    <div class="test-card">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-quote">"Great service and great value. Highly recommend."</p>
+      <div class="test-author">— Cameron O'Mahony</div>
+    </div>
+    <div class="test-card">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-quote">"Had my A/C serviced and a routine service done on my Hyundai i30. Everything went great, nice and quick and the aircon was finally nice and cold!"</p>
+      <div class="test-author">— Kaylie Fowler</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="section-head proc">
+    <span class="label">How It Works</span>
+    <h2>From Phone Call to Keys-in-Hand.</h2>
+  </div>
+  <div class="process-steps">
+    <div class="proc-step">
+      <div class="proc-num">01</div>
+      <h3>Give Us a Bell</h3>
+      <p>Call (03) 5821 4494 or drop in to Naomi Street and tell us what's going on with the car.</p>
+    </div>
+    <div class="proc-step">
+      <div class="proc-num">02</div>
+      <h3>Book a Time That Suits</h3>
+      <p>We'll find a slot that works around your week and give you a realistic idea of cost before you commit.</p>
+    </div>
+    <div class="proc-step">
+      <div class="proc-num">03</div>
+      <h3>We Get the Job Sorted</h3>
+      <p>Our team carries out the work using quality parts, and we'll ring you straight away if anything unexpected pops up.</p>
+    </div>
+    <div class="proc-step">
+      <div class="proc-num">04</div>
+      <h3>Back on the Road</h3>
+      <p>Pick up your car the same day where possible, with a clear rundown of exactly what was done and why.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="section-head dark" style="text-align:center; margin-left:auto; margin-right:auto;">
+    <span class="label">Common Questions</span>
+    <h2>Straight Answers, No Runaround.</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q"><span class="hex-bullet"></span>Will servicing my car here affect my new car warranty?</button>
+      <div class="faq-a"><p>Not at all. Under Australian Consumer Law you're free to have logbook servicing done at any qualified workshop — we use the right parts and stamp your logbook so your manufacturer warranty stays fully intact.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q"><span class="hex-bullet"></span>How much does an air conditioning regas cost?</button>
+      <div class="faq-a"><p>It depends on the refrigerant your vehicle uses and whether there's an underlying leak, but we'll always quote you up-front before starting. Most standard regas jobs are completed the same day so you're not sweating through Shepparton's summer.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q"><span class="hex-bullet"></span>Do you work on all makes and models?</button>
+      <div class="faq-a"><p>Yes — Holdens, Fords, Toyotas, Hyundais, European makes, 4WDs, light commercials, the lot. Our diagnostic equipment covers modern vehicles and we've got plenty of experience with older models too.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q"><span class="hex-bullet"></span>Can I get a quote before any work is done?</button>
+      <div class="faq-a"><p>Absolutely, and we wouldn't have it any other way. We'll inspect the car, explain what's needed in plain English, and give you a firm price before we proceed — no surprises when you collect the keys.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOURS LOCATION -->
+<section class="hours-location">
+  <div class="hl-grid">
+    <div class="hl-info">
+      <span class="label" style="color: var(--accent); font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.25em; display:block; margin-bottom: 16px;">Find the Workshop</span>
+      <h2>Hours & Location</h2>
+      <ul class="hours-list">
+        <li><span class="day"><span class="hex-bullet"></span>Monday</span><span class="time">8:00 AM – 5:00 PM</span></li>
+        <li><span class="day"><span class="hex-bullet"></span>Tuesday</span><span class="time">8:00 AM – 5:00 PM</span></li>
+        <li><span class="day"><span class="hex-bullet"></span>Wednesday</span><span class="time">8:00 AM – 5:00 PM</span></li>
+        <li><span class="day"><span class="hex-bullet"></span>Thursday</span><span class="time">8:00 AM – 5:00 PM</span></li>
+        <li><span class="day"><span class="hex-bullet"></span>Friday</span><span class="time">8:00 AM – 5:00 PM</span></li>
+        <li class="closed"><span class="day"><span class="hex-bullet"></span>Saturday</span><span class="time">Closed</span></li>
+        <li class="closed"><span class="day"><span class="hex-bullet"></span>Sunday</span><span class="time">Closed</span></li>
+      </ul>
+      <div class="address-block">
+        <strong>Drop In</strong>
+        9 Naomi St, Shepparton VIC 3630, Australia
+      </div>
+    </div>
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps?q=9+Naomi+St,+Shepparton+VIC+3630&output=embed" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div>
+      <span class="label" style="color: var(--accent); font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.25em; display:block; margin-bottom: 16px;">Talk to a Real Mechanic</span>
+      <h2>Ring the Workshop.</h2>
+      <p class="lead">Got a noise that wasn't there yesterday? Aircon blowing warm? Just want a fair quote? Pick up the phone — we'll have a chat.</p>
+      <a href="tel:0358214494" class="phone-mega"><i class="fa-solid fa-phone"></i> (03) 5821 4494</a>
+    </div>
+    <div class="contact-card">
+      <h3>Contact Details</h3>
+      <div class="info-row"><i class="fa-solid fa-location-dot"></i><div>9 Naomi St,<br>Shepparton VIC 3630</div></div>
+      <div class="info-row"><i class="fa-solid fa-phone"></i><a href="tel:0358214494" style="color: var(--primary); text-decoration: none; font-weight: 600;">(03) 5821 4494</a></div>
+      <div class="info-row"><i class="fa-solid fa-clock"></i><div>Mon – Fri · 8:00 AM – 5:00 PM</div></div>
+      <div class="info-row"><i class="fa-solid fa-envelope"></i><div>Send us a message and we'll get back to you.</div></div>
+      <a href="mailto:info@sheppartonautocare.com.au?subject=Service%20Enquiry&body=Hi%20Shepparton%20Autocare%2C%0A%0AI'd%20like%20to%20book%20in%20for%3A%0A%0AVehicle%3A%0APreferred%20day%3A%0A%0AThanks%2C" class="mailto-btn"><i class="fa-solid fa-paper-plane"></i> Email the Workshop</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <a href="#top" class="logo"><span class="hex-mark"></span> Shepparton Autocare</a>
+  <p>9 Naomi St, Shepparton VIC 3630 · <a href="tel:0358214494">(03) 5821 4494</a></p>
+  <p>&copy; 2026 Shepparton Autocare. All rights reserved. Honest mechanics, Goulburn Valley proud.</p>
+</footer>
+
+<script>
+// Hamburger
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+hamburger.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+  const icon = hamburger.querySelector('i');
+  icon.classList.toggle('fa-bars');
+  icon.classList.toggle('fa-xmark');
+});
+document.querySelectorAll('.nav-links a').forEach(a => {
+  a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    const icon = hamburger.querySelector('i');
+    icon.classList.add('fa-bars');
+    icon.classList.remove('fa-xmark');
+  });
+});
+
+// FAQ
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    btn.parentElement.classList.toggle('open');
+  });
+});
+</script>
+
+</body>
+</html>
